@@ -1,4 +1,4 @@
-This repository contains a risk assessment conducted for SKYREK, aiming to identify and mitigate weaknesses, vulnerabilities, and failures within its digital infrastructure — particularly across its web solutions and business-critical systems.
+This repository contains a risk assessment conducted for SKYREK, aiming to identify and mitigate weaknesses, vulnerabilities, and failures within its digital infrastructure ,particularly across its web solutions and business-critical systems.
 
 This assessment leverages the OCTAVE Allegro risk management framework to systematically evaluate potential threats, especially those that could impact:
 
